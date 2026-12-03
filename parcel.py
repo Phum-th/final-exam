@@ -19,6 +19,8 @@ class Parcel:
     """
 
     def __init__(self, tracking_id: str, owner: str):
+
+
         """Strip surrounding whitespace; reject empty/non-string values.
 
         Raise ValueError if either input is not a nonempty string
@@ -34,16 +36,20 @@ class Parcel:
         ValueError: tracking_id and owner must be nonempty strings
         """
         # TODO: validate inputs; initialize _tracking_id, _owner, _collected.
+        self.tracking_id = str(tracking_id).strip()
+        self.owner = str(owner)
         raise NotImplementedError('TODO: Parcel.__init__')
-
+    
     @property
     def tracking_id(self) -> str:
+        
         """Read-only normalized tracking ID.
 
         >>> Parcel(' PK-2 ', 'Nok').tracking_id
         'PK-2'
         """
         # TODO
+        return self.tracking_id
         raise NotImplementedError('TODO: Parcel.tracking_id')
 
     @property
@@ -54,6 +60,7 @@ class Parcel:
         'Nok'
         """
         # TODO
+        return self.owner
         raise NotImplementedError('TODO: Parcel.owner')
 
     @property

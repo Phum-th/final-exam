@@ -21,3 +21,21 @@ structures, validation, and helper methods.  Do not edit test_system.py.
 """
 
 # Write the entire ParcelDesk class below.
+class ParcelDesk:
+    def __init__():
+
+
+    def register(tracking_id:str,owner:str):
+
+
+
+    def find(tracking_id:str):
+
+    def pending_for(owner:str):
+
+    def pickup(tracking_id:str,owner:str):
+
+    def history():
+
+    def __len__(self):
+        
